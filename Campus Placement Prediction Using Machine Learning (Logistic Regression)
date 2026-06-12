@@ -1,0 +1,150 @@
+# 🎓 Campus Placement Prediction Using Machine Learning
+
+## 📌 Project Overview
+
+The Campus Placement Prediction System is a Machine Learning project that predicts whether a student is likely to get placed or not based on academic performance, skills, internships, projects, and other placement-related factors.
+
+This project uses **Logistic Regression**, a classification algorithm, to predict placement outcomes.
+
+---
+
+## 🎯 Objective
+
+- Predict student placement status using Machine Learning.
+- Analyze factors that influence campus placements.
+- Help students understand important skills required for better placement opportunities.
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+- Jupyter Notebook
+
+---
+
+## 🤖 Machine Learning Algorithm
+
+### Logistic Regression
+
+Logistic Regression is used because the output variable is binary:
+
+- 1 → Placed
+- 0 → Not Placed
+
+---
+
+## 📂 Dataset Features
+
+The dataset contains features such as:
+
+- CGPA
+- Major Projects
+- Workshops/Certifications
+- Mini Projects
+- Technical Skills
+- Communication Skill Rating
+- Internship Experience
+- Hackathon Participation
+- 12th Percentage
+- 10th Percentage
+- Backlogs
+- Branch
+
+---
+
+## 🔄 Project Workflow
+
+1. Data Collection
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Data Preprocessing
+5. Feature Selection
+6. Train-Test Split
+7. Model Training using Logistic Regression
+8. Model Evaluation
+9. Prediction
+
+---
+
+## 📊 Model Evaluation
+
+The model performance is evaluated using:
+
+- Accuracy Score
+- Confusion Matrix
+- Classification Report
+
+---
+
+## 📈 Results
+
+The Logistic Regression model successfully predicts student placement status based on given academic and skill-related features.
+
+---
+
+## 🚀 How to Run the Project
+
+### Step 1: Clone Repository
+
+```bash
+git clone <your-github-link>
+```
+
+### Step 2: Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 3: Run Notebook
+
+Open:
+
+```
+Campus_Placement_Prediction.ipynb
+```
+
+and execute all cells.
+
+---
+
+## 📁 Project Structure
+
+```
+Campus-Placement-Prediction/
+│
+├── dataset/
+│   └── internship_placement_dataset.csv
+│
+├── Campus_Placement_Prediction.ipynb
+│
+├── placement_model.pkl
+│
+├── requirements.txt
+│
+└── README.md
+```
+
+---
+
+## 👩‍💻 Author
+
+**Tamilselvi S**
+
+GitHub: Tamilselvi-sundaram
+
+LinkedIn: Tamilselvi S
+
+---
+
+## ⭐ Future Improvements
+
+- Build a web application using Flask/Streamlit.
+- Add a student skill recommendation system.
+- Compare multiple ML algorithms like Random Forest and XGBoost.
